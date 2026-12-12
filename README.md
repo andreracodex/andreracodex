@@ -49,26 +49,6 @@ Building modern web applications, scalable systems, and intuitive user interface
 
 ---
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=andreracodex&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=andreracodex&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
-</p>
-
----
-
-## 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=andreracodex&theme=tokyo-night&hide_border=true" alt="Contribution graph"/>
-</p>
-
----
-
 ## 🔥 Current Focus
 
 - Building modern frontend applications with **Next.js and Vue.js**
