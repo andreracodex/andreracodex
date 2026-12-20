@@ -1,4 +1,4 @@
-# Hi 👋, I'm Tirta Rachmandiri W.
+# Hi hola, I'm Tirta Rachmandiri W.
 
 ### Frontend Developer • Full-Stack Developer • Tech Explorer
 
@@ -10,7 +10,7 @@ Building modern web applications, scalable systems, and intuitive user interface
 
 ---
 
-## 🚀 About Me
+## About Me
 
 - 🔭 Currently building modern web-based applications and digital solutions
 - 🌱 Exploring **Golang, Next.js, Node.js, Laravel, Vue.js, and Flutter**
